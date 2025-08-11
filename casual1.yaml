@@ -1,0 +1,19 @@
+nodes:
+  - A
+  - B
+  - C
+  - D
+
+edges:
+  - [A, B]
+  - [A, C]
+  - [B, D]
+  - [C, D]
+
+data:
+  A: normal(0, 1)
+  B: A + np.random.normal(0, 1)
+  C: np.sin(A) + np.random.normal(0, 1)
+  D: B + C + np.random.normal(0, 1)
+
+samples: 1000
